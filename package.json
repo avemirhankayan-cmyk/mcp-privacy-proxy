@@ -1,0 +1,13 @@
+{
+  "name": "mcp-privacy-proxy",
+  "version": "1.0.0",
+  "description": "Purpose limitation enforcement layer for MCP tool calls. Intercepts every tool call, surfaces it for human approval, and logs all decisions.",
+  "main": "proxy/server.js",
+  "scripts": {
+    "start": "node proxy/server.js",
+    "dev": "MCP_TARGET=http://localhost:4000 node proxy/server.js"
+  },
+  "keywords": ["mcp", "privacy", "gdpr", "purpose-limitation", "ai-governance"],
+  "author": "Emirhan Kayan",
+  "license": "MIT"
+}
